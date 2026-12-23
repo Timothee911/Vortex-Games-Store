@@ -2,7 +2,7 @@
 
 La boutique : https://timothee911.github.io/Vortex-Games-Store/
 
-Le compte, les réglages de l'admin et deux des jeux viennent du dépôt Vortex-Games.
+Le compte, les réglages de l'admin et quatre des jeux viennent du dépôt Vortex-Games.
 
 ## Modifier le site
 - `jeux.js` : les jeux et les actualités. Pour une nouvelle actualité, copie un bloc de `ACTUS` et mets-le en premier.
