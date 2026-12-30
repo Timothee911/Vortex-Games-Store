@@ -1,4 +1,4 @@
-# Chenzen Games Store
+# Night Ghost Games Store
 
 La boutique : https://timothee911.github.io/Vortex-Games-Store/
 
