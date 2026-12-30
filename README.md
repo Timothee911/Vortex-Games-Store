@@ -1,4 +1,4 @@
-# Vortex Games Store
+# Chenzen Games Store
 
 La boutique : https://timothee911.github.io/Vortex-Games-Store/
 
